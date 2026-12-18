@@ -1,9 +1,9 @@
 # Hi, I'm Radhakrishnan 👋
-Passionate about technology and a self-motivated professional with over 15 years of experience in training and technical program management. Expertise in developing and delivering skill-based training programs. Extensive experience in Linux server administration, containerization, Kubernetes, container and Kubernetes security, and Azure DevOps. Proven ability to manage and lead technical training programs, ensuring alignment with organizational goals and fostering continuous learning and development.
+Results-driven technology leader with 18+ years of experience spanning technical program management, cloud-native engineering, and enterprise capability building. Specializes in system design, generative AI, and scaling delivery excellence across Kubernetes, container security, Linux, and Azure DevOps—bridging deep technical credibility with strategic leadership to align teams, mitigate risk, and deliver measurable business impact.
 
 #### About Me...
 - 👀 I'm interested in continuous learning
-- 💞️ I’m looking to collaborate in the areas of Kubernetes, cloud and DevOps
+- 💞️ I’m looking to collaborate in the areas of Kubernetes, cloud and DevOps, Generative AI
 - 🌱 I have a Ph.D degree in Computer Science and Engineering. (<b>Study:</b> Automatic sleep stage classification in home environments)
 - 📫 How to reach me blrk.research@gmail.com
 
