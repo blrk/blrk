@@ -4,7 +4,7 @@ Results-driven technology leader with 18+ years of experience spanning technical
 #### About Me...
 - 👀 I'm interested in continuous learning
 - 💞️ I’m looking to collaborate in the areas of Kubernetes, cloud and DevOps, Generative AI
-- 🌱 I have a Ph.D degree in Computer Science and Engineering. (<b>Study:</b> Automatic sleep stage classification in home environments)
+- 🌱 Ph.D. in Computer Science and Engineering with full-lifecycle ML/DL pipeline ownership—spanning signal and spectrogram preprocessing, feature engineering and selection, model training and tuning, validation, and low-power edge deployment trade-offs
 - 📫 How to reach me blrk.research@gmail.com
 
 #### Skills
